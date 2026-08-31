@@ -4,7 +4,7 @@
 # Olá, eu sou o Gabriel Monteiro! 👋
 ### Dev Junior
 
-[![Portifólio](https://notmonteiro.github.io/Portifolio/index.html)](https://shields.io))]([https://[seu-site].com](https://notmonteiro.github.io/Portifolio/index.html))
+[![Portifólio](https://notmonteiro.github.io/Portifolio/index.html)](https://notmonteiro.github.io/Portifolio/index.html))
 
 ---
 
