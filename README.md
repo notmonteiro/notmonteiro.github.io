@@ -4,7 +4,7 @@
 # Olá, eu sou o Gabriel Monteiro! 👋
 ### Dev Junior
 
-[![Portifólio](https://notmonteiro.github.io/Portifolio/index.html)](https://notmonteiro.github.io/Portifolio/index.html))
+[![Portifólio](https://notmonteiro.github.io/Portifolio/index.html)](https://notmonteiro.github.io/Portifolio/index.html)
 
 ---
 
@@ -12,7 +12,7 @@
 Sou um desenvolvedor de software focado em criar aplicações web de alto desempenho. Gosto de resolver problemas complexos de arquitetura e aprender novas ferramentas.
 
 - 🔭 Atualmente trabalhando em: **[Portifólio pessoal Bielo Design]**
-- 🌱 Aprendendo no momento: *[Superior Análise e Desenvolvimento de Sistemas]**
+- 🌱 Aprendendo no momento: **[Superior Análise e Desenvolvimento de Sistemas]**
 - 💬 Pode me perguntar sobre: **[Computadores, Design grpafico, Jogos, Comunicação e relações sociais]**
 - 📫 Como me encontrar: **[https://www.instagram.com/gb.designestudio]**
 
