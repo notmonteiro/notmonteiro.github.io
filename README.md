@@ -4,7 +4,7 @@
 # Olá, eu sou o Gabriel Monteiro! 👋
 ### Dev Junior
 
-[![Portifólio](https://notmonteiro.github.io/Portifolio/index.html)](https://notmonteiro.github.io/Portifolio/index.html)
+[![Portifólio](https://bielo-design.netlify.app/index.html)](https://bielo-design.netlify.app/index.html)
 
 ---
 
