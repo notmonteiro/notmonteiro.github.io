@@ -13,7 +13,7 @@ Sou um desenvolvedor de software focado em criar aplicações web de alto desemp
 - 🔭 Atualmente trabalhando em: **[Portifólio pessoal Bielo Design]**
 - 🌱 Aprendendo no momento: **[Superior Análise e Desenvolvimento de Sistemas]**
 - 💬 Pode me perguntar sobre: **[Computadores, Design gráfico, Jogos, Comunicação e relações sociais]**
-- 📫 Como me encontrar: **[https://www.instagram.com/gb.designestudio]**
+- 📫 Como me encontrar: **[https://www.instagram.com/ubieeel]**
 
 ---
 
